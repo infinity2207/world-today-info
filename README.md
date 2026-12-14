@@ -1,7 +1,10 @@
 # The World Today
 
-The World Today is a daily YouTube Shorts news channel. Every morning an automated tool on the channel owner's own account
-summarises the most talked-about world news in about one minute and uploads the video to our own YouTube channel.
+The World Today is a daily YouTube Shorts news channel. Every morning an internal tool owned by the channel
+uploads one short video summarising the most talked-about world news to our own YouTube channel
+using YouTube API Services.
 
+- YouTube channel: KANAL-ADRESİN
 - Privacy policy: [privacy.html](privacy.html)
-- Contact: asarslan2207@gmail.com
+- Terms of service: [terms.html](terms.html)
+- Contact: infinity2207as@gmail.com
